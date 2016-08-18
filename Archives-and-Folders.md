@@ -23,3 +23,5 @@
 * server/routes/ : routes folder, add new routes here;
 
 * server/routes/*.js : specification of the routes; 
+
+* demos/ : some nodejs exemples;
